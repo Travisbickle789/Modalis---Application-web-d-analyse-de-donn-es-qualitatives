@@ -1,0 +1,2 @@
+# Modalis---Application-web-d-analyse-de-donn-es-qualitatives
+· Calcul automatique, a partir d'un fichier Excel, du tableau de codage (disjonctifet cumulatif), du  tableau de Burt et des tableaux de contingence.  · Test du khi-deux et distances entre individus, avec conclusions générees automatiquement ; calculs  valides avec SciPy sur le jeu de données du Ttanic. Serveur Flask, interface web React/TypeScript
